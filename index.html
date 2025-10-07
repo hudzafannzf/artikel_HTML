@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pencemaran Udara Dunia — Dampak dan Solusi</title>
+  <style>
+    :root {
+      --accent: #1e88e5;       /* biru langit */
+      --accent-dark: #1565c0;  /* biru lebih dalam */
+      --accent-light: #b3e5fc; /* biru muda */
+      --bg: #f0f4f8;
+      --card: #ffffff;
+      --text: #102a43;
+      --muted: #627d98;
+      --radius: 8px;
+      --container: 960px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    article > header {
+  background: white;      /* hilangkan warna biru */
+  color: #102a43;         /* teks jadi hitam */
+  padding: 0;             /* hapus padding tambahan jika ada */
+  box-shadow: none;       /* hilangkan bayangan jika muncul */
+}
+
+
+    /* HEADER */
+    header {
+      background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .site-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+    }
+    h1 {
+      font-size: 1.3rem;
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav a {
+      color: #e3f2fd;
+      font-weight: 500;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+
+    /* MAIN LAYOUT */
+    main {
+      max-width: var(--container);
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    article {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    /* HERO IMAGE */
+    #hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+    #hero figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+      font-style: italic;
+    }
+
+    /* ARTICLE CONTENT */
+    article > header h2 {
+      color: var(--text); /* <-- WARNA JUDUL SEKARANG HITAM */
+      margin-top: 0;
+    }
+    .meta strong {
+      color: var(--text); /* <-- WARNA PENULIS DAN TANGGAL HITAM */
+    }
+    .content h2, .content h3 {
+      color: var(--accent-dark); /* warna biru hanya untuk subjudul isi artikel */
+      margin-top: 1.5rem;
+    }
+    .content p {
+      margin-bottom: 1rem;
+    }
+
+    /* GALERI */
+    .galeri {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .galeri figure {
+      background: var(--card);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+    .galeri figure:hover {
+      transform: scale(1.02);
+    }
+    .galeri img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .galeri figcaption {
+      padding: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 3rem;
+      padding: 1.5rem 1rem;
+      background: var(--accent-dark);
+      color: #e3f2fd;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #bbdefb;
+    }
+    footer a:hover {
+      color: white;
+    }
+
+    @media (max-width: 640px) {
+      .site-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+      nav ul {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="site-inner" role="banner">
+      <h1>🌍 Pencemaran Udara Dunia</h1>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Artikel</a></li>
+          <li><a href="#">Galeri</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h2>Pencemaran Udara Global: Dampak dan Solusi</h2>
+        <p class="meta">
+          Oleh <strong>Muhammad Huzaifah Annazif</strong> • <time datetime="2025-10-07">7 Oktober 2025</time>
+        </p>
+      </header>
+
+      <div id="hero">
+        <figure>
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.RtvtRqrXCV9PqIj-i6GmrgHaHZ?pid=Api"
+            srcset="
+              https://tse2.mm.bing.net/th/id/OIP.RtvtRqrXCV9PqIj-i6GmrgHaHZ?pid=Api 800w,
+              https://tse3.mm.bing.net/th/id/OIP.oBamHWUhl--WuxtuPFnZsQHaJQ?pid=Api 1200w
+            "
+            sizes="(max-width: 600px) 100vw, 800px"
+            alt="Polusi udara di kota besar dunia"
+            loading="eager"
+            width="1200"
+            height="700"
+          />
+          <figcaption>Langit kota tertutup kabut polusi — foto: World Economic Forum</figcaption>
+        </figure>
+      </div>
+
+      <div class="content">
+        <p>
+          Pencemaran udara kini menjadi ancaman global yang berdampak langsung pada kesehatan manusia, lingkungan, dan perubahan iklim. Polusi udara tidak hanya menurunkan kualitas udara yang kita hirup, tetapi juga mempengaruhi stabilitas ekosistem di seluruh dunia.
+        </p>
+        <h3>Dampak Kesehatan yang Mengkhawatirkan</h3>
+        <p>
+          Menurut WHO, lebih dari 90% populasi dunia hidup di wilayah dengan kualitas udara di bawah standar aman. Polutan seperti <strong>PM2.5</strong> dan <strong>NO₂</strong> menyebabkan jutaan kematian dini setiap tahun akibat penyakit jantung, stroke, dan infeksi paru.
+        </p>
+        <h3>Sumber Utama Pencemar</h3>
+        <p>
+          Polusi udara bersumber dari pembakaran bahan bakar fosil (kendaraan bermotor dan industri), pembakaran biomassa, dan kebakaran hutan. Di kota besar seperti New Delhi, Beijing, dan Jakarta, kabut asap menjadi pemandangan umum pada musim kering.
+        </p>
+        <h3>Langkah Penanggulangan</h3>
+        <p>
+          Solusi global mencakup transisi ke energi terbarukan, transportasi publik ramah lingkungan, dan penegakan regulasi emisi industri. Individu juga dapat berkontribusi dengan mengurangi penggunaan kendaraan pribadi dan menanam pohon di lingkungan sekitar.
+        </p>
+      </div>
+
+      <section aria-labelledby="galeri-heading">
+        <h3 id="galeri-heading">Galeri: Potret Polusi Udara Dunia</h3>
+        <div class="galeri">
+          <figure>
+            <img
+              src="https://tse3.mm.bing.net/th/id/OIP.pmN_DZ5MY6ewIVgadWzUbQHaD0?pid=Api"
+              alt="Kota diselimuti kabut asap"
+              loading="lazy"
+              width="800"
+              height="600"
+            />
+            <figcaption>Kota besar diselimuti kabut asap tebal.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://tse1.mm.bing.net/th/id/OIP.5rBu0L2DCXzIlNAbnVVzDAHaFO?pid=Api"
+              alt="Data polusi udara dunia"
+              loading="lazy"
+              width="800"
+              height="600"
+            />
+            <figcaption>Visualisasi data polusi udara dari Our World in Data.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://tse3.mm.bing.net/th/id/OIP.oBamHWUhl--WuxtuPFnZsQHaJQ?pid=Api"
+              alt="Inovasi melawan polusi udara"
+              loading="lazy"
+              width="800"
+              height="600"
+            />
+            <figcaption>Inovasi teknologi untuk menekan polusi udara.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>
+      Untuk informasi lebih lanjut, hubungi kami di
+      <a href="mailto:info@lingkungan.org">info@lingkungan.org</a>
+    </p>
+    <p>&copy; <time datetime="2025">2025</time> Artikel Lingkungan Global</p>
+  </footer>
+
+</body>
+</html>
